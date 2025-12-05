@@ -88,12 +88,12 @@
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <ui:InputDialog Options="{x:Null}" OptionsString="{x:Null}" DisplayName="Input Dialog" sap:VirtualizedContainerService.HintSize="387.2,241.6" sap2010:WorkflowViewState.IdRef="InputDialog_1" IsPassword="False" Label="Enter 1st number" Title="NUM 1">
+    <ui:InputDialog Options="{x:Null}" OptionsString="{x:Null}" DisplayName="Num1" sap:VirtualizedContainerService.HintSize="387.2,241.6" sap2010:WorkflowViewState.IdRef="InputDialog_1" IsPassword="False" Label="Enter 1st number" Title="NUM 1">
       <ui:InputDialog.Result>
         <OutArgument x:TypeArguments="x:Double">[n1]</OutArgument>
       </ui:InputDialog.Result>
     </ui:InputDialog>
-    <ui:InputDialog Options="{x:Null}" OptionsString="{x:Null}" DisplayName="Input Dialog" sap:VirtualizedContainerService.HintSize="387.2,241.6" sap2010:WorkflowViewState.IdRef="InputDialog_2" IsPassword="False" Label="Enter 2nd number" Title="NUM2">
+    <ui:InputDialog Options="{x:Null}" OptionsString="{x:Null}" DisplayName="Num2" sap:VirtualizedContainerService.HintSize="387.2,241.6" sap2010:WorkflowViewState.IdRef="InputDialog_2" IsPassword="False" Label="Enter 2nd number" Title="NUM2">
       <ui:InputDialog.Result>
         <OutArgument x:TypeArguments="x:Double">[n2]</OutArgument>
       </ui:InputDialog.Result>
